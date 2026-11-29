@@ -70,7 +70,12 @@ En Medellín, el 0,10 m que declara la ficha del modelo se conserva como sensibi
 | sigma_por_terreno_segmentos.csv | Bogotá | 5eabaf693a2f1ac96440e700fa667d971dc605a4e78109e36ff7b74c1d99af82 |
 | sigma_por_terreno_resumen.csv | Bogotá | 8e3d0875ad2cbb4c8a8010207b4c9035321b2bcf310f271ca8c5f7e56fea5eee |
 | copernicus_dem_N04_00_W075_00.tif (insumo) | Bogotá | 01434300ecd2be4a226fb863b9a88df15e01e42c07ba02bf8aed2125049d1da8 |
-
+| alturas_simuladas_bogota.npz | Bogotá | 419be2175f36100c6658599be84e60bb03dae522d9a130050d53b303a6443dec |
+| alturas_simuladas_medellin.npz | Medellín | 983ee4e45e56f724a289f683e6b03d3710f80437f1fb92dfab3430a781bd9b81 |
+| D4_alturas_esquinas.csv (insumo, del módulo del grafo) | Bogotá | 2074440ae17fc988f1384413b5b8476b11aa5a28e9ed4bc5364b3845fee25ed0 |
+| D4M_alturas_esquinas.csv (insumo, del módulo del grafo) | Medellín | 312714f97de6fbcb23457262f9210d61deac649b5729d00a0c871ae9ce6e27da |
+| resolucion_degradada_segmentos.csv | Medellín | f438be703cc4fc5a8793402f35c65071016094be72ed977d55f8c553c7a62352 |
+| resolucion_degradada_resumen.csv | Medellín | 92443a0a5818560fe9e519b37a68702d55fcf1b072384991139f30ca5de734b7 |
 Con estas huellas se comprueba que un archivo es el mismo que usaron el ruteo y el documento.
 
 ## Auxiliares de Bogotá
@@ -96,7 +101,7 @@ Con estas huellas se comprueba que un archivo es el mismo que usaron el ruteo y 
 | aux_revision_visual_extremas.py | La revisión en Street View de los tramos más empinados |
 | aux_sigma_por_terreno.py | Rama de sensibilidad con un σz por tipo de terreno; no cambia el archivo oficial |
 | aux_verificar_contrato.py | Verifica que el archivo de salida cumpla las columnas y reglas acordadas con el módulo del grafo |
-
+| aux_alturas_simuladas.py | Genera 100 simulaciones del error de altura de las esquinas (σz y correlación exponencial de cada ciudad) para propagar la incertidumbre de la pendiente hasta la ruta. Sirve para Bogotá y Medellín (--ciudad bogota / medellin) |
 ## Auxiliares de Medellín
 
 | Script | Qué hace |

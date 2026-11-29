@@ -116,7 +116,7 @@ Con estas huellas se comprueba que un archivo es el mismo que usaron el ruteo y 
 | aux_tuneles.py | Lista los túneles y revisa su pendiente de boca a boca |
 | aux_verificar_contrato.py | Verifica que el archivo de salida cumpla lo acordado con el módulo del grafo |
 | aux_vertices_igac.py | Compara el modelo con los vértices del IGAC en Medellín y da el σz (0,539 m) |
-
+| aux_resolucion_degradada.py | Mide el efecto aislado de la resolución: degrada el DTM de 1 m a 5, 10 y 30 m por promedio de píxeles y recalcula la pendiente de los mismos 4.000 tramos con la función del programa principal. Salidas: resolucion_degradada_segmentos.csv y resolucion_degradada_resumen.csv |
 
 ## Datos y licencias
 

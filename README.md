@@ -14,8 +14,9 @@ El trabajo está dividido. Cada uno tiene su propia carpeta y su propio README c
 
 | Carpeta | Módulo | Qué produce |
 |---|---|---|
-| `[VERIFICAR carpeta]` | Terreno y pendiente | Pendiente de cada segmento de las dos redes con su error, a partir de los modelos de terreno LiDAR, y error vertical medido con los vértices del IGAC |
-| `[VERIFICAR carpeta]` | Grafo vial y ruteo | Grafo dirigido de cada ciudad, inventario de estaciones de carga, rutas de mínima distancia y de mínimo consumo, y accesibilidad |
+| `modulo_terreno_pendiente` | Terreno y pendiente | Pendiente de cada segmento de las dos redes con su error, a partir de los modelos de terreno LiDAR, y error vertical medido con los vértices del IGAC |
+| `modulo_grafo` | Grafo vial y ruteo | Grafo dirigido de cada ciudad, rutas de mínima distancia y de mínimo consumo|
+| `modulo_inventario_estaciones` | Estaciones de carga | Inventario de estaciones de carga, y accesibilidad |
 
 ## Orden de ejecución
 
@@ -42,7 +43,7 @@ Python. Las librerías y sus versiones están en el archivo `requirements.txt` d
 
 ## Datos y licencias
 
-El código se publica con licencia . Esa licencia cubre solo el código, no los datos.
+El código se publica con licencia MIT license . Esa licencia cubre solo el código, no los datos.
 
 Los datos derivados conservan la licencia de su fuente, por eso los de cada ciudad se entregan por separado:
 

@@ -239,6 +239,10 @@ MALLA_FUENTE = ("Secretaria Distrital de Movilidad - SDM, Instituto de "
                 "Desarrollo Urbano - IDU, Unidad Administrativa Especial de "
                 "Catastro Distrital - UAECD, Secretaria Distrital de "
                 "Planeacion - SDP")
+
+# Licencia verificada (ficha IDECA de la Malla Vial Integral y catalogo del Mapa de
+# Referencia en Datos Abiertos Bogota). "Licencia de Uso Abierta" era la descripcion
+# general de la Alcaldia, no el nombre de la licencia.
 MALLA_LICENCIA = "Licencia de Uso Abierta (IDECA)"
 
 # [VERIFICADO] La capa NO declara fecha de actualizacion: editingInfo viene
@@ -854,8 +858,8 @@ SHA256_REVISION_EXTREMAS_MED = "f10b110c78652820f08e4d0f9e7914795ac8580c45bdbad2
 # Sensibilidad: la red oficial NO cambia; aparte se corre sin escaleras ni senderos.
 CATEGORIAS_NO_VEHICULARES_MED = ("Escalera", "Sendero_o_paso_angosto")
 # Version oficial de D4 Medellin (celda 23): bitacora de la corrida citada y su huella.
-BITACORA_OFICIAL_D4M = "bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json"
-SHA256_BITACORA_OFICIAL_D4M = "59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f"
+BITACORA_OFICIAL_D4M = "bitacora_ejecucion_D4M_20261202_082941_cierre_092843.json"
+SHA256_BITACORA_OFICIAL_D4M = "9b076b39c8839d26cce2f01aa40caa964a6e68ed6001fbd44a19085c9902018e"
 
 # ---------------------------------------------------------------- D4 regla de puentes
 # Mismo criterio que Medellin: una arista extrema sobre puente o tunel (marca de OSM,

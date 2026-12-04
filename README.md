@@ -10,13 +10,14 @@ El trabajo compara, en Bogotá y Medellín, la ruta de mínima distancia con la 
 
 ## Qué hay en el repositorio
 
-El trabajo está dividido. Cada uno tiene su propia carpeta y su propio README con el detalle de cómo se ejecuta.
+El trabajo está dividido en módulos. Cada módulo tiene su propia carpeta y su propio README con el detalle de cómo se ejecuta.
 
 | Carpeta | Módulo | Qué produce |
 |---|---|---|
 | `modulo_terreno_pendiente` | Terreno y pendiente | Pendiente de cada segmento de las dos redes con su error, a partir de los modelos de terreno LiDAR, y error vertical medido con los vértices del IGAC |
-| `modulo_grafo` | Grafo vial y ruteo | Grafo dirigido de cada ciudad, rutas de mínima distancia y de mínimo consumo|
-| `modulo_inventario_estaciones` | Estaciones de carga | Inventario de estaciones de carga, y accesibilidad |
+| `modulo_grafo` | Grafo vial y ruteo | Grafo dirigido de cada ciudad, rutas de mínima distancia y de mínimo consumo, y batería necesaria para llegar a una estación de carga |
+| `modulo_inventario_estaciones` | Estaciones de carga | Inventario de estaciones de carga a partir de OpenStreetMap y OpenChargeMap |
+| `pagina_web` | Página web | Presentación interactiva de los resultados de las dos ciudades |
 
 ## Orden de ejecución
 
@@ -26,7 +27,9 @@ Las etapas se ejecutan en este orden. Cada una comprueba la huella SHA-256 de lo
 2. **D2:** grafo dirigido de Bogotá y de Medellín.
 3. **Módulo de terreno y pendiente:** pendiente de cada segmento del grafo.
 4. **D3:** unión del grafo con la pendiente.
-5. **D4:** ruteo y accesibilidad (`D4_grafo_ruteo.ipynb` para Bogotá y `D4_ruteo_medellin.ipynb` para Medellín).
+5. **Módulo de consumo:** energía de cada tramo para los doce vehículos (carpetas `modelo_consumo/` para Bogotá y `modelo_consumo_v2/` para Medellín).
+6. **D4:** ruteo y accesibilidad (`D4_grafo_ruteo.ipynb` para Bogotá y `D4_ruteo_medellin.ipynb` para Medellín).
+7. **Página web:** `empaquetar_bogota.py` convierte las salidas oficiales de D4 en los archivos que lee `pagina_web/historia/bogota.html`.
 
 ## Requisitos
 
@@ -34,16 +37,16 @@ Python. Las librerías y sus versiones están en el archivo `requirements.txt` d
 
 ## Archivos oficiales
 
-| Resultado | Archivo | SHA-256 (inicio) |
+| Resultado | Archivo | SHA-256 |
 |---|---|---|
-| Pendiente de Bogotá | `bogota_pendientes_segmentos_mdt2020_v1_1.csv` | `445009d19b07…` |
-| Pendiente de Medellín | `medellin_pendientes_segmentos_dtm2021_v3.csv` | `2aaba7230df0…` |
+| Pendiente de Bogotá | `bogota_pendientes_segmentos_mdt2020_v1_1.csv` | `445009d19b07c61d7e0e789c5ab0adf3a56a794dec8640baf54e61c4ea560c4b` |
+| Pendiente de Medellín | `medellin_pendientes_segmentos_dtm2021_v3.csv` | `2aaba7230df0845116775e5100d3bc9292f67c4041a33aed1082d28d69f68e5e` |
 | Ruteo de Bogotá | `bitacora_ejecucion_D4_20261119_130812_cierre_192643.json` | `043c671e0d3f…` |
-| Ruteo de Medellín | `bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json` | `59bfabe40322…` |
+| Ruteo de Medellín | `bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json` | `59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f` |
 
 ## Datos y licencias
 
-El código se publica con licencia MIT license . Esa licencia cubre solo el código, no los datos.
+El código se publica con licencia MIT (archivo `LICENSE`). Esa licencia cubre solo el código, no los datos.
 
 Los datos derivados conservan la licencia de su fuente, por eso los de cada ciudad se entregan por separado:
 
@@ -55,11 +58,15 @@ Los datos derivados conservan la licencia de su fuente, por eso los de cada ciud
 | Sentido vial de Medellín (Secretaría de Movilidad) | CC BY-SA 4.0 |
 | Red de Control Vertical (IGAC) | CC BY 4.0 |
 | OpenStreetMap | ODbL 1.0, © colaboradores de OpenStreetMap |
-| OpenChargeMap | |
+| OpenChargeMap | CC BY 4.0 (los registros que OCM importa de otros proveedores conservan la licencia de su proveedor) |
+| Límites municipales (IGAC) | CC BY 4.0 |
+| Manzanas catastrales de Bogotá (UAECD, IDECA) | CC BY 4.0 |
+
+La página web muestra datos derivados de las dos ciudades, por eso cita las fuentes y sus licencias en la leyenda del mapa.
 
 ### Datos de entrada
 
-Los datos de entrada no se incluyen en el repositorio, por su tamaño y, en algunos casos, porque su licencia no permite redistribuir el original. Cada fuente se descarga de la dirección indicada en el Anexo A del documento, donde también están su versión y su fecha de descarga, si la fuente cambió desde la descarga original, el programa se detiene y lo avisa.
+Los datos de entrada no se incluyen en el repositorio, por su tamaño y, en algunos casos, porque su licencia no permite redistribuir el original. Cada fuente se descarga de la dirección indicada en el Anexo A del documento, donde también están su versión y su fecha de descarga. Si la fuente cambió desde la descarga original, el programa se detiene y lo avisa.
 
 El MDT 2020 de Bogotá no se puede descargar completo, el servicio solo responde consultas punto por punto. El módulo de terreno y pendiente guarda esas consultas en una caché y tiene una opción para reproducir el archivo de pendientes desde ella, sin volver a consultar el servicio.
 

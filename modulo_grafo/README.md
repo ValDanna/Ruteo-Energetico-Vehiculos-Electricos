@@ -18,22 +18,23 @@ El identificador de cada segmento es `<código de la vía>_<parte>_<FT|TF>`. Cad
 modulo_grafo/
 ├── README.md
 ├── bogota/
-│       ├── constantes_d1.py           parámetros de las dos ciudades (rutas, fuentes, decisiones)
-│       ├── d1_procedencia.py          huellas de archivos y de segmentos
-│       ├── d1_malla.py                descarga y congela la Malla Vial
-│       ├── d1_grafo.py, d1_red.py, d1_bogota.py   funciones para armar la red
-│       ├── D2_grafo_bogota.ipynb      red dirigida y archivo para el módulo de terreno
-│       ├── D3_union_pendiente.ipynb   revisa y une las pendientes
-│       ├── D4_grafo_ruteo.ipynb       ruteo, consumo y accesibilidad
-│       ├── LEEME.txt                  instrucciones de ejecución paso a paso
-│       └── requirements.txt
+│   ├── constantes_d1.py           parámetros de las dos ciudades (rutas, fuentes, decisiones)
+│   ├── d1_procedencia.py          huellas de archivos y de segmentos
+│   ├── d1_malla.py                descarga y congela la Malla Vial
+│   ├── d1_grafo.py, d1_red.py, d1_bogota.py   funciones para armar la red
+│   ├── D2_grafo_bogota.ipynb      red dirigida y archivo para el módulo de terreno
+│   ├── D3_union_pendiente.ipynb   revisa y une las pendientes
+│   ├── D4_grafo_ruteo.ipynb       ruteo, consumo, accesibilidad e incertidumbre
+│   ├── LEEME.txt                  instrucciones de ejecución paso a paso
+│   └── requirements.txt
 └── medellin/
-        ├── d2_medellin.py
-        ├── D2_grafo_medellin.ipynb
-        ├── D3_union_pendiente_medellin.ipynb
-        ├── D4_ruteo_medellin.ipynb
-        ├── LEEME.txt
-        └── requirements.txt
+    ├── d2_medellin.py             funciones propias de Medellín
+    ├── medellin_prueba_osm.ipynb  prueba de OpenStreetMap contra la capa «Sentido vial» (no hace parte de los resultados)
+    ├── D2_grafo_medellin.ipynb
+    ├── D3_union_pendiente_medellin.ipynb
+    ├── D4_ruteo_medellin.ipynb
+    ├── LEEME.txt
+    └── requirements.txt
 ```
 
 Los cuadernos de Medellín usan el mismo `constantes_d1.py` y el mismo `d1_procedencia.py` de Bogotá, porque el método es el mismo y solo cambia lo propio de cada ciudad. Para correrlos, todo va en una sola carpeta de trabajo, como explica el LEEME.txt.
@@ -48,7 +49,9 @@ Cada ciudad se corre por separado, en orden D2 → D3 → D4. El LEEME.txt de ca
 4. Correr D3. Si el archivo no cumple lo acordado, el cuaderno se detiene y no une nada.
 5. Poner la carpeta del modelo de consumo (`modelo_consumo/`, y `modelo_consumo_v2/` para Medellín) junto a `constantes_d1.py` y correr D4.
 
-Cada cuaderno revisa al empezar las huellas SHA256 de todo lo que lee: si un insumo cambió, falla en vez de dar otro resultado sin avisar. Ningún cuaderno sobrescribe un resultado que ya existe; si lo encuentra, comprueba que sea idéntico. Cada corrida escribe una bitácora, y la última celda de D4 deja la versión oficial con sus huellas.
+Cada cuaderno revisa al empezar las huellas SHA256 de todo lo que lee: si un insumo cambió, falla en vez de dar otro resultado sin avisar. Ningún cuaderno sobrescribe un resultado que ya existe; si lo encuentra, comprueba que sea idéntico. Cada corrida escribe una bitácora, y D4 deja al final la versión oficial con sus huellas (`D4_version_oficial.json` y `D4M_version_oficial.json`).
+
+Para la incertidumbre de la pendiente (100 simulaciones de las alturas), D4 necesita además el archivo de alturas simuladas del módulo de terreno: `alturas_simuladas_bogota.npz` o `alturas_simuladas_medellin.npz`. En Bogotá esa celda tarda cerca de tres horas.
 
 ## Parámetros adoptados
 
@@ -62,7 +65,7 @@ Cada cuaderno revisa al empezar las huellas SHA256 de todo lo que lee: si un ins
 | Segmentos dirigidos | 225.704 | 39.160 |
 | Esquinas | 94.795 | 16.396 |
 | Pendientes usadas (módulo de terreno) | σz 0,536 m | σz 0,539 m |
-| Estaciones de carga | 52 | 18 |
+| Estaciones de carga para carros | 52 | 18 (de las 19 del inventario, una no es para carros) |
 | Muestra de viajes | 5.250 (3 terrenos × 5 distancias × 350) | 4.200 (3 terrenos × 4 distancias × 350) |
 | Semilla de la muestra | 20261026 | 20261026 |
 | Castigo a tramos de más de 35 % | k = 50 | k = 50 (la regla da k = 1, que queda como sensibilidad) |
@@ -106,14 +109,14 @@ Cada cuaderno tiene pruebas que pueden fallar y detienen la corrida.
 
 - **D2**: identificadores únicos, sentidos FT/TF consistentes y lectura de vuelta del archivo exportado.
 - **D3**: los identificadores coinciden en los dos sentidos, la pendiente neta y la acumulada cuadran con la longitud, el signo FT/TF es simétrico, la clase INVIAS se recalcula y el σz es el adoptado.
-- **D4**: quitar calles nunca acorta una ruta y no hay ciclos que ganen energía. Las energías se comprueban por otro camino (networkx con Bellman-Ford puro), las corridas se reproducen idénticas y la versión oficial coincide con la corrida citada.
+- **D4**: quitar calles nunca acorta una ruta y no hay ciclos que ganen energía. Las energías se comprueban por otro camino, con Bellman-Ford puro de networkx: en una red de prueba pequeña y en una muestra de viajes de la red real (10 con k = 0 y 3 con k = 50). Las corridas se reproducen idénticas y la versión oficial coincide con la corrida citada.
 
 ## Datos y licencias
 
 Los datos no están en este repositorio, solo el código. Los archivos de resultados se identifican por su huella SHA256.
 
 - Malla Vial de Bogotá: Catastro / IDECA, con atribución a SDM, IDU, UAECD y SDP.
-- Red vial de Medellín: capa «Sentido vial» de la Secretaría de Movilidad de Medellín. [completar licencia]
+- Red vial de Medellín: capa «Sentido vial» de la Secretaría de Movilidad de Medellín, CC BY-SA 4.0.
 - OpenStreetMap: © colaboradores de OpenStreetMap, ODbL 1.0.
-- Límites municipales: IGAC, capa nacional de municipios.
+- Límites municipales: IGAC, capa nacional de municipios, CC BY 4.0.
 - Las pendientes vienen del módulo de terreno y heredan su licencia, igual que todo lo que se calcula con ellas (alturas de esquina, energías y rutas): Bogotá CC BY-NC-SA 4.0 y Medellín CC BY-SA 4.0. Por eso los resultados de cada ciudad van en archivos separados.

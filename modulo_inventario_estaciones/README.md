@@ -17,6 +17,7 @@ modulo_inventario_estaciones/
 │   ├── constantes.py              convenciones compartidas (fecha de corte, límites, umbrales, rutas)
 │   ├── requirements.txt
 │   ├── LEEME.txt                  instrucciones de ejecución paso a paso
+│   ├── Entregable A1/             bitácora de la exclusión de los datos de Google Maps (esos datos no están en el repositorio)
 │   ├── Entregable A2/A2.ipynb     descarga de OSM (Overpass) por ciudad
 │   ├── Entregable A3/A3.ipynb     descarga de OCM (Colombia) y recorte por ciudad
 │   └── Entregable A4/A4.ipynb     contraste en un solo sentido, OCM contra OSM (queda como registro)
@@ -78,8 +79,8 @@ El módulo del grafo lee `B2_1_clasificacion_verificada.csv`, `B1_fusiones_inter
 Los datos no están en este repositorio, solo el código. Los archivos se identifican por su huella SHA256.
 
 - OpenStreetMap: © colaboradores de OpenStreetMap, ODbL 1.0.
-- OpenChargeMap: datos de openchargemap.org, con atribución a OCM y a los proveedores de cada registro.
-- Manzanas de Bogotá: UAECD / IDECA, CC BY 4.0.
+- OpenChargeMap: datos de openchargemap.org, CC BY 4.0 para lo que aporta la comunidad de OCM; los registros importados de otros proveedores conservan la licencia de su proveedor, con atribución a cada uno.
+- Manzanas de Bogotá: UAECD / IDECA, CC BY 4.0 (Resolución 2372 de 2020 de la UAECD).
 - Límites municipales: IGAC, capa nacional de municipios.
 
 La llave de la API de OCM no está en el código: A3 la lee de la variable de entorno `OCM_API_KEY`, y solo hace falta si no existe el crudo congelado.

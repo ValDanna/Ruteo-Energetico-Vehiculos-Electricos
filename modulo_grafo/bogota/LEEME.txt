@@ -2,7 +2,7 @@ Grafo y ruteo de Bogotá: instrucciones de ejecución
 
 Carpeta de trabajo
    Todos los cuadernos leen sus rutas de constantes_d1.py, que toma como raíz la carpeta donde está guardado.
-   Por eso se arma UNA sola carpeta de trabajo con todo lo de bogota/Codigo y medellin/Codigo juntos
+   Por eso se arma UNA sola carpeta de trabajo con todo lo de modulo_grafo/bogota y modulo_grafo/medellin juntos
    (constantes_d1.py, d1_*.py, d2_medellin.py y los cuadernos). Esa carpeta debe estar al lado de
    "Bloque A" y "Bloque B" (inventario de estaciones de carga), porque D4 busca ahí las estaciones:
 
@@ -48,7 +48,10 @@ Carpeta de trabajo
         regla_puentes_castigo.csv         aaf96937d808ac947fdc2610bb77716101f1c88cbe6534ff69cd4f35e09e3ca6
    Correr de arriba abajo. La corrida completa tarda varias horas; la celda 12 (corridas de energía) es la
    más larga. Las celdas 15e y 15f van al final porque solo leen resultados ya escritos.
-   Salidas en entregables/D4. La celda 23 escribe D4_version_oficial.json con la bitácora citada y sus huellas.
+      Salidas en entregables/D4. Al final, el cuaderno escribe D4_version_oficial.json con la bitácora citada y sus huellas.
+   La celda 25 (incertidumbre de la pendiente) necesita además, del módulo de terreno:
+        alturas_simuladas_bogota.npz      419be2175f36100c6658599be84e60bb03dae522d9a130050d53b303a6443dec
+   Hace 100 simulaciones, tarda cerca de tres horas y escribe en entregables/D4/incertidumbre.
    Corrida oficial: bitacora_ejecucion_D4_20261119_130812_cierre_192643.json
 
 5. Comprobar la reproducción

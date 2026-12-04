@@ -1,8 +1,8 @@
 Grafo y ruteo de Medellín: instrucciones de ejecución
 
 Carpeta de trabajo
-   La misma de Bogotá: los cuadernos de Medellín usan constantes_d1.py y d1_procedencia.py de bogota/Codigo.
-   Se arma una sola carpeta con todo lo de bogota/Codigo y medellin/Codigo, al lado de "Bloque A" y
+      La misma de Bogotá: los cuadernos de Medellín usan constantes_d1.py y d1_procedencia.py de modulo_grafo/bogota.
+   Se arma una sola carpeta con todo lo de modulo_grafo/bogota y modulo_grafo/medellin, al lado de "Bloque A" y
    "Bloque B" (ver el LEEME.txt de Bogotá). Bloque A debe tener constantes.py y el límite IGAC
    (Municipios_Junio_2026.gpkg), porque D2M recorta la red con él (código DANE 05001).
 
@@ -37,9 +37,12 @@ Carpeta de trabajo
    - Copiar en datos_crudos/recibidos, tal como llegan del módulo de terreno:
         revision_104_medellin_completada.csv  f10b110c78652820f08e4d0f9e7914795ac8580c45bdbad275a4ddf4dd42d59e
         ascenso_linea_recta_medellin.csv      3ce2a9822cd66a276762ac224216c97b78976dcfc364d0085c17a20f660c225b
-   Correr de arriba abajo; tarda unos 35 minutos. No modifica nada de Bogotá.
-   Salidas en entregables/D4_medellin. La celda 23 comprueba la corrida citada contra constantes_d1.py
+      Correr de arriba abajo; sin la celda de incertidumbre tarda unos 35 minutos. No modifica nada de Bogotá.
+   Salidas en entregables/D4_medellin. Al final, el cuaderno comprueba la corrida citada contra constantes_d1.py
    y escribe D4M_version_oficial.json.
+   La celda de incertidumbre de la pendiente necesita además, del módulo de terreno:
+        alturas_simuladas_medellin.npz    983ee4e45e56f724a289f683e6b03d3710f80437f1fb92dfab3430a781bd9b81
+   Hace 100 simulaciones y escribe en entregables/D4_medellin/incertidumbre.
    Corrida oficial: bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json
       SHA256 59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f
 

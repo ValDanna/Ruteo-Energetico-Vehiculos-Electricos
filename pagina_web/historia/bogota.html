@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ruteo energético urbano</title>
+<title>Ruteo energético de vehículos eléctricos según su masa y la pendiente del terreno en Bogotá y Medellín</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,200..800,0..100,0..1;1,9..144,200..800,0..100,0..1&family=Inter+Tight:wght@300..600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/5.24.0/maplibre-gl.min.css">
@@ -588,14 +588,14 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
   </div>
   <h1 class="escalon revela d1" id="tituloEscalon">
     <span>Ruteo energético</span>
-    <span>de vehículos eléctricos compactos</span>
-    <span>en topografía urbana</span>
-    <span>de alta pendiente</span>
+    <span>de vehículos eléctricos</span>
+    <span>según su masa y la pendiente</span>
+    <span>del terreno en Bogotá y Medellín</span>
     <svg id="perfilTitulo" aria-hidden="true"></svg>
   </h1>
   <div class="portada-pie revela d3">
-    <div><small>Equipo</small>Jhonny Andrés Calpa Forero<br>Danna · Emily</div>
-    <div><small>Tutora</small>Diana Angélica Pulido López</div>
+    <div><small>Autores</small>Jhonny Andrés Calpa Forero<br>Emily Dayana Duarte Arévalo<br>Danna Valbuena Plazas</div>
+    <div><small>Tutora</small>Diana Angélica Pulido López<small style="margin-top:.6rem">Cotutora</small>Yessica Liceth Velásquez Castiblanco</div>
     <div><small>Casos de estudio</small>Bogotá y Medellín</div>
   </div>
   <div class="baja revela d4">baja para empezar</div>
@@ -653,8 +653,8 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
       <div>
         <h3>Por qué</h3>
         <p>El ruteo convencional optimiza distancia o tiempo, pero el consumo de un eléctrico
-          depende del perfil de pendiente. En los compactos pesa más: batería pequeña, menos margen
-          ante un desvío y un motor de potencia limitada para subir.</p>
+          depende del perfil de pendiente, y pesa más en los carros de batería pequeña, que tienen
+          menos margen ante un desvío.</p>
         <p class="nota">Y no existe telemetría abierta de carros eléctricos en ciudades andinas de
           alta pendiente.</p>
       </div>
@@ -701,12 +701,12 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
 <section class="escena" id="pregunta" data-nombre="La pregunta">
   <div class="preguntas">
     <p class="fase revela">La pregunta de investigación</p>
-    <h2 class="revela d1">¿En qué medida la topografía cambia la ruta óptima de un carro eléctrico
-      compacto?</h2>
-    <h2 class="revela d2">¿Y qué parte de la red vial es realmente alcanzable con las estaciones de
-      carga que se pueden verificar?</h2>
+    <h2 class="revela d1">¿Cuánto difiere la ruta de mínimo consumo de la de mínima distancia, y cómo
+      cambia esa diferencia según la pendiente del terreno y la masa del vehículo?</h2>
+    <h2 class="revela d2">¿Y qué tan accesible es la infraestructura de carga verificable desde la
+      red vial?</h2>
     <div class="porque revela d3">
-      <div><b>Por qué compacto</b>Baterías chicas: un desvío mal calculado los deja sin margen.</div>
+      <div><b>Por qué una flota</b>Doce carros de distinta masa y batería: un desvío mal calculado deja sin margen a los de batería pequeña.</div>
       <div><b>Por qué estas dos ciudades</b>Las dos tienen modelos de terreno LiDAR de resolución
         submétrica o métrica, y relieves contrastantes.</div>
       <div><b>Con una regla</b>Sólo datos abiertos, que cualquiera pueda descargar y verificar.</div>
@@ -719,11 +719,11 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
   <div class="par" style="grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); align-items:center">
     <div>
       <p class="fase revela">Objetivo general</p>
-      <p class="general revela d1">Caracterizar el efecto de la topografía urbana sobre el consumo
-        energético y el ruteo de vehículos eléctricos compactos en Bogotá y Medellín, empleando
-        exclusivamente fuentes de datos abiertas, y estimar la alcanzabilidad de la red vial dada
-        la infraestructura de carga efectivamente verificable.</p>
-      <p class="nota revela d2">Tal como quedó escrito en el anteproyecto.</p>
+      <p class="general revela d1">Cuantificar el efecto de la pendiente del terreno y de la masa del
+        vehículo sobre la diferencia entre la ruta de mínima distancia y la ruta de mínimo consumo
+        energético de vehículos eléctricos en Bogotá y Medellín, y caracterizar la accesibilidad de
+        la infraestructura de carga verificable, empleando exclusivamente fuentes de datos abiertas.</p>
+      <p class="nota revela d2">Como aparece en la sección 1.4 del documento.</p>
     </div>
     <div class="revela d2">
       <p class="nota" style="margin-bottom:.6rem">Objetivos específicos</p>
@@ -743,10 +743,10 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
     <div class="fases revela d3" id="fases">
       <div class="hilo" aria-hidden="true"></div>
       <div class="f"><i>1</i><b>Inventario de estaciones de carga</b><span>Saber dónde se puede cargar de verdad.</span><em>Objetivo 4</em></div>
-      <div class="f"><i>2</i><b>Mapa de calles con su pendiente</b><span>Cuánto sube o baja cada tramo, y con qué error.</span><em>Objetivos 1 y 3</em></div>
+      <div class="f"><i>2</i><b>Mapa de calles con su pendiente</b><span>Cuánto sube o baja cada tramo, y con qué error.</span><em>Objetivo 1</em></div>
       <div class="f"><i>3</i><b>Modelo de consumo del vehículo</b><span>Cuánta batería gasta el carro en un tramo.</span><em>Objetivo 2</em></div>
-      <div class="f"><i>4</i><b>Comparación de rutas</b><span>La más corta contra la de menor consumo.</span><em>Objetivo 5</em></div>
-      <div class="f"><i>5</i><b>Alcanzabilidad</b><span>Desde qué esquinas se llega a cargar, y se vuelve.</span><em>Objetivo 5</em></div>
+      <div class="f"><i>4</i><b>Comparación de rutas</b><span>La más corta contra la de menor consumo.</span><em>Objetivo 3</em></div>
+      <div class="f"><i>5</i><b>Alcanzabilidad</b><span>Desde qué esquinas se llega a cargar, y se vuelve.</span><em>Objetivo 4</em></div>
       <div class="f"><i>6</i><b>Contraste entre ciudades</b><span>El mismo método en Medellín. Va con cada fase: usa el botón de ciudad.</span><em>Objetivo general</em></div>
     </div>
   </div>
@@ -1060,6 +1060,11 @@ kbd{font:500 .7rem var(--texto); border:1px solid var(--linea2); border-bottom-w
     <div id="leyLimite" style="display:flex; align-items:center; gap:.5rem; margin-top:.4rem">
       <i style="width:18px;height:0;border-top:2px dashed #dfe7ef"></i>
       límite municipal (IGAC)</div>
+    <div style="margin-top:.6rem; max-width:30ch; line-height:1.4; color:var(--tinta3); font-size:.72rem">
+      Datos: OpenStreetMap (ODbL), OpenChargeMap, UAECD/IDECA, Alcaldía de Medellín e IGAC.
+      Las pendientes de Bogotá y todo lo que se calcula con ellas son CC BY-NC-SA 4.0; las de Medellín, CC BY-SA 4.0.
+      <a href="https://github.com/ValDanna/Ruteo-Energetico-Vehiculos-Electricos" target="_blank" rel="noopener"
+         style="color:var(--tinta2)">Código (MIT)</a></div>
   </div>
 </section>
 
@@ -1380,6 +1385,11 @@ const TESIS = {
     cotejo: { k0_ladera_mas5: 46.4, k0_ciudad_mas5: 13.2, k0_baja: 3.51, k0_cambia: 74.5,
               dolphin_peor_pct: 8.10, kwid_20_pesimista: 99.831 },
   },
+  // Cifra principal del documento (Tabla 4.9): baja ponderada de la energía total, k = 0,
+  // Dolphin a mediodía; razón volver/llegar emparejada por esquina (4.1.6). Celda 26 de D4 y D4M.
+  energia_total: { bog: 2.30, med: 2.53, ic_bog: [2.13, 2.49], ic_med: [2.37, 2.72],
+                   dist_bog: 1.26, dist_med: 1.40, wh_bog: 41, wh_med: 33 },
+  razon_volver_llegar: { bog: 1.20, med: 2.25, p90_bog: 3.42, p90_med: 8.08 },
   med: {
     nombre: "Medellín",
     mdt: "DTM-LiDAR 2021, celdas de 1 m (Catastro de Medellín)",          // constantes_d1
@@ -1520,16 +1530,14 @@ function cubos(valores, cortes) {
   const nombre = id => document.getElementById(id)?.dataset.nombre || id;
   const bog = TESIS.bog, med = TESIS.med;
   const OBJ = [
-    ["Construir un grafo dirigido de la red vial de ambas ciudades, con pendiente por segmento derivada de modelos digitales de terreno LiDAR.",
-      ["ciudades", "fase2"], `${nf(bog.tramos_red)} y ${nf(med.tramos_red)} tramos dirigidos en las redes oficiales.`],
-    ["Implementar un modelo de consumo energético para vehículo eléctrico compacto, calibrarlo con telemetría abierta y validarlo contra consumos homologados publicados.",
+    ["Construir un grafo dirigido georreferenciado de la red vial de Bogotá y Medellín, con la pendiente de cada tramo derivada de modelos digitales de terreno LiDAR, cuantificando su exactitud vertical contra puntos de control geodésicos independientes, la incertidumbre que propaga a la pendiente y el efecto de la resolución del modelo sobre esa estimación.",
+      ["ciudades", "fase2", "confianza"], `${nf(bog.tramos_red)} y ${nf(med.tramos_red)} tramos dirigidos en las redes de ruteo. Error vertical medido de ${nf(bog.sigma_z, 3)} m en Bogotá y ${nf(med.sigma_z, 3)} m en Medellín.`],
+    ["Implementar y validar un modelo físico de consumo energético para una flota de vehículos eléctricos de distinta masa, contrastándolo con el consumo homologado publicado por los fabricantes y calibrando sus parámetros con telemetría abierta, declarando el alcance de esa calibración.",
       ["fase3", "verificacion"], `Doce carros. Ir y volver por la misma calle da ${nf(bog.fisica.wh_m, 2)} y ${nf(med.fisica.wh_m, 2)} Wh por metro de desnivel, dentro de lo que predice la física.`],
-    ["Cuantificar el efecto de la resolución del modelo digital de elevación sobre la estimación de pendiente y, en consecuencia, sobre la de consumo.",
-      ["confianza", "extremos"], `Error vertical medido de ${nf(bog.sigma_z, 3)} m; llevado a la pendiente, ${nf(bog.err_pend_mediana, 2)} puntos de mediana.`],
-    ["Consolidar un inventario verificado de estaciones de carga a partir de dos fuentes abiertas, cuantificando su incertidumbre posicional y de atributos.",
-      ["fase1"], `${nf(EST.length)} estaciones en Bogotá y ${nf(med.estaciones.length)} en Medellín.`],
-    ["Comparar el ruteo por mínima energía frente al ruteo por mínima distancia, y estimar la alcanzabilidad de la red bajo la infraestructura de carga existente.",
-      ["resultado", "alcance", "trayecto"], `Ahorran más del 5 % el ${nf(bog.cotejo.k0_ciudad_mas5, 1)} % de los viajes en Bogotá y el ${nf(med.estratos.ciudad.mas5, 1)} % en Medellín.`],
+    ["Comparar, sobre una muestra declarada de pares origen-destino, la ruta de mínima distancia con la ruta de mínimo consumo energético, cuantificando su diferencia en distancia recorrida y energía consumida, y su variación según el vehículo, la franja horaria y la composición de la red.",
+      ["resultado"], `La energía total baja ${nf(TESIS.energia_total.bog, 2)} % en Bogotá y ${nf(TESIS.energia_total.med, 2)} % en Medellín, con ${nf(TESIS.energia_total.dist_bog, 2)} % y ${nf(TESIS.energia_total.dist_med, 2)} % más de distancia.`],
+    ["Consolidar un inventario verificado de estaciones de carga a partir de fuentes abiertas, con su incertidumbre de posición y de atributos, y cuantificar el costo energético de alcanzar la estación más conveniente (la de menor costo de energía) desde la red vial de cada ciudad.",
+      ["fase1", "alcance", "trayecto"], `${nf(EST.length)} estaciones en Bogotá y ${nf(med.estaciones.length)} en Medellín. Volver cuesta más que llegar en ${nf(bog.volver_mas_pct, 1)} % y ${nf(med.volver_mas_pct, 1)} % de las esquinas.`],
   ];
   $("#objs").innerHTML = OBJ.map(([t, ids, dato]) => `<li><p>${t}</p>
     <div class="donde"><span class="dato">${dato}</span></div></li>`).join("");
@@ -1673,8 +1681,9 @@ function cubos(valores, cortes) {
   $("#filasRes").addEventListener("mouseleave", ocultar);
   const bc = fB("Bogota"), mc = me.ciudad;
   $("#franjaCiudad").innerHTML = `
-    <div><b>${nf(+bc.baja_intensidad_pct, 1)} % · ${nf(mc.baja, 1)} %</b>menos energía por kilómetro en toda la ciudad,
-      Bogotá y Medellín, si cada viaje toma la ruta de mínimo consumo</div>
+    <div><b>${nf(TESIS.energia_total.bog, 2)} % · ${nf(TESIS.energia_total.med, 2)} %</b>menos energía total en los viajes de la muestra,
+      Bogotá y Medellín, si cada viaje toma la ruta de mínimo consumo, con ${nf(TESIS.energia_total.dist_bog, 2)} % y
+      ${nf(TESIS.energia_total.dist_med, 2)} % más de distancia</div>
     <div><b>${nf(+bc.pct_ruta_cambia, 1)} % · ${nf(mc.cambia, 1)} %</b>de los viajes toma una ruta distinta de la más corta</div>
     <div><b>${nf(+fB50("Bogota").pct_ahorro_mayor_5, 1)} % · ${nf(TESIS.med.mas5_k50, 1)} %</b>ahorran más del 5 % aunque se
       eviten las calles de más de 35 %
@@ -1833,9 +1842,8 @@ function cubos(valores, cortes) {
 {
   const b = TESIS.bog, m = TESIS.med;
   $("#notaSigma").innerHTML = `Llevado a la pendiente de cada calle, ese error da una mediana de
-    ${nf(b.err_pend_mediana, 2)} puntos de pendiente. En Medellín no se pudo medir: no hay suficientes
-    vértices del IGAC con coordenada calculada. La ficha oficial declara ${nf(m.sigma_ficha, 2)} m y la rama
-    oficial usa ${nf(m.sigma_z, 3)} m.`;
+    ${nf(b.err_pend_mediana, 2)} puntos de pendiente. En Medellín solo 9 vértices del IGAC sirvieron: con
+    ellos el error es de ${nf(m.sigma_z, 3)} m; la ficha oficial declara ${nf(m.sigma_ficha, 2)} m.`;
   const maxErr = Math.max(...b.estimacion.map(x => x.err));
   $("#cadena").innerHTML = `
     <div class="eslabon"><div><h3>Donde el modelo de terreno no llega</h3>
@@ -2266,8 +2274,8 @@ COTEJO.filter(x => !x.pasa).forEach(x => console.warn("Cifra copiada que no cuad
     ["El modelo de consumo no se pudo comprobar en pendientes del 8 al 15 %",
       "La única telemetría abierta de eléctricos (VED y eVED) es de Ann Arbor, terreno plano. La capa de arrancar y frenar también se calibró allí, no con baterías medidas ni con datos de Bogotá.",
       "Anteproyecto, sección 5.2 · constantes_d1"],
-    ["En Medellín el error vertical no se midió",
-      `No hay suficientes vértices del IGAC con coordenada calculada en la ciudad. La ficha oficial declara ${nf(m.sigma_ficha, 2)} m; la rama oficial usa ${nf(m.sigma_z, 3)} m.`,
+    ["En Medellín el error vertical se midió con pocos puntos",
+      `Solo 9 vértices del IGAC sirvieron en la ciudad. Con ellos el error es de ${nf(m.sigma_z, 3)} m; la ficha oficial declara ${nf(m.sigma_ficha, 2)} m.`,
       "constantes_d1, ramas de pendiente de Medellín"],
     ["Donde el terreno no tiene dato, la pendiente es estimada",
       `En el borde el error típico es de ${nf(b.borde[0], 2)} a ${nf(b.borde[1], 2)} puntos, con una cola grande. Es el ${nf(b.sin_altura.pct, 2)} % de los tramos de Bogotá, pero pesa en Usme rural: con el otro método su peor esquina pasa de 8,1 % a 9,9 % de batería.`,
@@ -2303,19 +2311,22 @@ COTEJO.filter(x => !x.pasa).forEach(x => console.warn("Cifra copiada que no cuad
     <div style="--c:var(--bog)"><span class="cifra">${vb}<small>${ub}</small></span><span>Bogotá${sb ? " · " + sb : ""}</span></div>
     <div style="--c:var(--med)"><span class="cifra">${vm}<small>${um}</small></span><span>Medellín${sm ? " · " + sm : ""}</span></div></div>`;
   const H = [
-    ["Rutear por energía baja el consumo de toda la ciudad, no sólo el de algunos viajes",
-      duo("−" + nf(bBaja, 2), "−" + nf(me.ciudad.baja, 2), "%", "%"),
-      `kWh por cada 100 km, ponderado a la ciudad, BYD Dolphin al mediodía. La ruta de mínimo consumo es distinta de la
-       corta en ${nf(+bCiudad.pct_ruta_cambia, 1)} % de los viajes de Bogotá y ${nf(me.ciudad.cambia, 1)} % de los de Medellín.`],
+    ["Rutear por energía baja la energía total de los viajes, aunque el promedio es modesto",
+      duo("−" + nf(TESIS.energia_total.bog, 2), "−" + nf(TESIS.energia_total.med, 2), "%", "%"),
+      `Energía total de la muestra ponderada, BYD Dolphin al mediodía, k = 0, a cambio de ${nf(TESIS.energia_total.dist_bog, 2)} % y
+       ${nf(TESIS.energia_total.dist_med, 2)} % más de distancia. Cada viaje ahorra en promedio ${nf(TESIS.energia_total.wh_bog, 0)} Wh en Bogotá
+       y ${nf(TESIS.energia_total.wh_med, 0)} Wh en Medellín. La ruta de mínimo consumo es distinta de la corta en
+       ${nf(+bCiudad.pct_ruta_cambia, 1)} % de los viajes de Bogotá y ${nf(me.ciudad.cambia, 1)} % de los de Medellín.`],
     ["En Bogotá el ahorro se concentra en la ladera; en Medellín aparece también en el valle",
       duo(nf(+f("ladera").pct_ahorro_mayor_5, 1), nf(me.ladera.mas5, 1), "%", "%",
         `ladera; ${nf(+f("plano").pct_ahorro_mayor_5, 1)} % en plano`, `ladera; ${nf(me.plano.mas5, 1)} % en el valle`),
       "Viajes que ahorran más del 5 % de energía. Cada ciudad con su propio corte de ladera."],
     ["Llegar a cargar no es el problema; volver de la estación sí lo es",
-      duo(nf(b.volver.max_pct, 1), nf(m.volver.max_pct, 1), "%", "%", `volver; llegar ${nf(b.llegar.max_pct, 1)} %`, `volver; llegar ${nf(m.llegar.max_pct, 1)} %`),
-      `Batería del Dolphin en la peor esquina para volver. Volver cuesta más que llegar en ${nf(b.volver_mas_pct, 1)} % de las
+      duo(nf(TESIS.razon_volver_llegar.bog, 2), nf(TESIS.razon_volver_llegar.med, 2), "×", "×", "volver frente a llegar, mediana", "volver frente a llegar, mediana"),
+      `Razón entre volver y llegar en la misma esquina (mediana; percentil 90 de ${nf(TESIS.razon_volver_llegar.p90_bog, 2)} y
+       ${nf(TESIS.razon_volver_llegar.p90_med, 2)}). Volver cuesta más que llegar en ${nf(b.volver_mas_pct, 1)} % de las
        esquinas de Bogotá y ${nf(m.volver_mas_pct, 1)} % de las de Medellín.`],
-    ["Con 20 % de batería el Dolphin llega a cargar desde cualquier esquina; ir y volver no siempre alcanza",
+    ["Con 20 % de batería el Dolphin llega a cargar desde cualquier esquina de la red analizada; ir y volver no siempre alcanza",
       duo(nf(b.trayecto[2], 1), nf(m.trayecto[2], 1), "%", "%", "van y vuelven con 20 %", "van y vuelven con 20 %"),
       `Con 20 % llega a una estación el ${nf(+dol.alcanzable_20pct, 0)} % de las esquinas de Bogotá y el 100 % de las de
        Medellín. Con 25 %, van y vuelven el ${nf(b.trayecto[3], 1)} % y el ${nf(m.trayecto[3], 1)} % de los viajes.`],
@@ -2332,7 +2343,7 @@ COTEJO.filter(x => !x.pasa).forEach(x => console.warn("Cifra copiada que no cuad
       ["Kilómetros de calles", nf(M.km_red, 1), nf(m.km_red, 1)],
       ["Desnivel de la red", RED ? nf(RED.z1 - RED.z0, 0) + " m" : "—", mz ? nf(mz.z_max - mz.z_min, 0) + " m" : "—"]]],
     ["Pendiente", [
-      ["Error vertical σz", nf(b.sigma_z, 3) + " m, medido", nf(m.sigma_z, 3) + " m, no medido"],
+      ["Error vertical σz", nf(b.sigma_z, 3) + " m, medido", nf(m.sigma_z, 3) + " m, 9 vértices"],
       ["Tramos sin dato del terreno", nf(b.sin_altura.pct, 2) + " %", `${m.sin_altura.tramos} de ${nf(m.tramos)}`],
       ["Tramos de más de 35 % en la red", nf(M.aristas_extremas), nf(m.extremas_red)],
       ["Rutas que pasan por uno: sin castigo → k = 50", `${nf(b.k_curva[0], 1)} → ${nf(b.k_curva[6], 1)} %`, `${nf(m.k_curva[0], 1)} → ${nf(m.k_curva[6], 1)} %`]]],
@@ -2449,7 +2460,7 @@ COTEJO.filter(x => !x.pasa).forEach(x => console.warn("Cifra copiada que no cuad
       },
       bounds: [[a, b], [c, d]],
       fitBoundsOptions: { padding: { top: 70, bottom: 40, left: innerWidth > 900 ? 440 : 30, right: 60 } },
-      attributionControl: { compact: true }, maxPitch: 60
+      attributionControl: { compact: true, customAttribution: ["Red y estaciones: © colaboradores de OpenStreetMap (ODbL 1.0) · OpenChargeMap (CC BY 4.0)", "Malla Vial y MDT 2020: UAECD / IDECA (pendientes de Bogotá: CC BY-NC-SA 4.0)", "Sentido vial y DTM-LiDAR 2021: Alcaldía de Medellín (CC BY-SA 4.0)", "Límites: IGAC (CC BY 4.0)"] }, maxPitch: 60
     });
     mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     mapa.on("load", capas);

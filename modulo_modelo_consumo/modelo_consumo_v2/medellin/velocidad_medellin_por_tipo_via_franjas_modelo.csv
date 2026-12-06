@@ -1,0 +1,11 @@
+tipo_via,franja,velocidad_kmh,minimo_kmh,maximo_kmh,origen
+Continuo,pico_manana,44.3,,,medido 2018-2019 dias habiles
+Continuo,valle_dia,45.1,,,medido 2018-2019 dias habiles
+Continuo,pico_tarde,38.0,,,medido 2018-2019 dias habiles
+Continuo,valle_noche,45.1,,,medido 2018-2019 dias habiles (solo hora 20)
+Continuo,madrugada,59.5,56.8,59.5,"SUPUESTO: valle_dia x1.72 (razon madrugada/valle_dia de Bogota, ciudad; rango localidades 1.26-2.20), tope P95 medido=59.5"
+Interrumpido,pico_manana,24.2,,,medido 2018-2019 dias habiles
+Interrumpido,valle_dia,20.9,,,medido 2018-2019 dias habiles
+Interrumpido,pico_tarde,19.1,,,medido 2018-2019 dias habiles
+Interrumpido,valle_noche,24.6,,,medido 2018-2019 dias habiles (solo hora 20)
+Interrumpido,madrugada,35.0,26.3,35.0,"SUPUESTO: valle_dia x1.72 (razon madrugada/valle_dia de Bogota, ciudad; rango localidades 1.26-2.20), tope P95 medido=35.0"

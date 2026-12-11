@@ -25,13 +25,13 @@ modulo_terreno_pendiente/
 │       ├── requirements.txt
 │       └── auxiliares/                  validaciones y análisis complementarios
 └── medellin/
-└── Codigo/
-        ├── medellin_eda_terreno_pendiente.ipynb   análisis exploratorio 
-        ├── medellin_pendientes_config.py          parámetros del programa principal
-        ├── medellin_pendientes_dtm2021.py         programa principal
-        ├── LEEME.txt                              instrucciones de ejecución paso a paso
-        ├── requirements.txt
-        └── Auxiliares/                            validaciones y análisis complementarios
+        └── Codigo/
+                ├── medellin_eda_terreno_pendiente.ipynb   análisis exploratorio 
+                ├── medellin_pendientes_config.py          parámetros del programa principal
+                ├── medellin_pendientes_dtm2021.py         programa principal
+                ├── LEEME.txt                              instrucciones de ejecución paso a paso
+                ├── requirements.txt
+                └── Auxiliares/                            validaciones y análisis complementarios
 ```
 
 ## Cómo se ejecuta

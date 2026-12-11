@@ -1,5 +1,5 @@
 # Módulo de terreno y pendiente
-
+Autora: Danna Valbuena Plazas
 Este módulo calcula la pendiente de cada segmento de la red vial de Bogotá y de Medellín a partir de los modelos digitales de terreno LiDAR de cada ciudad. Cada pendiente se entrega con su error. El archivo resultante lo usa el módulo del grafo para construir la red y rutear, y el módulo de consumo para calcular la energía de cada tramo.
 
 Para cada segmento dirigido se calculan:

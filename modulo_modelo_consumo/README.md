@@ -18,6 +18,7 @@ Los cuadernos D4 del módulo del grafo (`modulo_grafo`) leen estas carpetas y **
 - Coeficientes de rodadura y Cd·A de los dos Tesla: certificados EPA/CARB (Model Y L1Y, docid 54289; Model 3 L13, docid 48706).
 - Capa 2: energía cinética positiva por kilómetro (PKE) de viajes reales del conjunto eVED (Ann Arbor); no son datos de Bogotá ni de Medellín.
 - Velocidades de Bogotá: Bitcarrier noviembre 2022 (SDM, CC BY 4.0). Velocidades de Medellín: MEData, corredores de 2018-2019 (supuesto de madrugada declarado en el código).
+- Red semafórica de Bogotá (Secretaría Distrital de Movilidad, Datos Abiertos Bogotá, CC BY 4.0): `modelo_consumo_v2/capa2_paradas/datos/red_semaforica_vehicular.geojson` es la versión depurada para la sensibilidad de la capa 2 con semáforos y giros. Su huella SHA-256 está en la Tabla A.4 de la tesis.
 
 ## Límites
 

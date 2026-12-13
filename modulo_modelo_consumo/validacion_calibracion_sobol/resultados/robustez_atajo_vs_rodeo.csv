@@ -1,0 +1,2 @@
+par,nombre_a,nombre_b,p_gana_corta,km_corta,km_larga,desnivel_corta,desnivel_larga,E_corta_media,E_larga_media,ahorro_medio_pct,ahorro_p5_pct,ahorro_p95_pct
+atajo_vs_rodeo,corta y empinada,larga y suave,1.0,5.0,8.3,169.4,170.2,1.3598941879794277,1.5645244677208345,12.984947250304534,9.70182381277868,15.869560685148357

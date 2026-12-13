@@ -1,0 +1,16 @@
+parametro,valor,unidad,origen,referencia,nota
+m_vacio,1506.0,kg,fabricante,"BYD Auto, ficha técnica DOLPHIN Essential (bydautomotive.com.au/dolphin)",Coincide con el dato europeo de 3320 lb en vacío (arenaev.com).
+m_ensayo,1556.35,kg,homologacion,"UNECE GTR No.15 (WLTP), masa de ensayo = mro + 25 kg + 15% de la carga útil",Carga útil = PBV 1700 kg − mro 1506 kg (evspecs.org).
+eps_rot,0.035,-,literatura,"Ehsani et al., 'Modern Electric, Hybrid Electric and Fuel Cell Vehicles'",Rango típico 0.03–0.05 en vehículos ligeros de una sola marcha. PARÁMETRO A CALIBRAR.
+cd,0.301,-,fabricante,"evspecs.org / arenaev.com, Cd = 0.301 para todas las variantes del Dolphin",Descartado el valor 0.22 que circula en blogs: no aparece en fuentes primarias.
+area_frontal,2.3064869999999997,m^2,estimado,"A = 0.83 × ancho(1.77 m) × alto(1.57 m), dimensiones del fabricante",BYD no publica área frontal. El factor 0.79–0.85 es el rango usual en hatchbacks. PARÁMETRO A CALIBRAR: solo importa el producto Cd·A.
+crr0,0.009,-,literatura,Neumáticos de baja resistencia 195/60 R16 sobre pavimento asfáltico en buen estado,Rango 0.007–0.013 según estado del pavimento. PARÁMETRO A CALIBRAR (y sensible al mal estado de la malla vial en Bogotá).
+crr1,0.0,s/m,estimado,"Término de dependencia con la velocidad, desactivado por defecto",Se activa solo si la calibración con eVED lo justifica.
+eta_traccion,0.88,-,literatura,Eficiencia media batería→rueda de tren motriz PMSM + inversor + reductor,0.85–0.92 en ciclo urbano. PARÁMETRO A CALIBRAR.
+eta_regen,0.7,-,literatura,Eficiencia rueda→batería en regeneración (motor + inversor + aceptación de la batería),LFP acepta menos corriente de carga que NMC. PARÁMETRO A CALIBRAR (crítico en descensos).
+frac_regen,0.85,-,estimado,Reparto entre freno regenerativo y freno de fricción en desaceleraciones suaves,PARÁMETRO A CALIBRAR.
+p_regen_max,45000.0,W,estimado,"Tope de regeneración ≈ 65% de la potencia pico del motor (70 kW, fabricante)",Define cuánta energía se pierde en bajadas largas y empinadas.
+p_aux,300.0,W,literatura,"Cargas auxiliares constantes sin clima (electrónica, luces, bombas)","Bogotá (~14 °C) y Medellín (~22 °C) casi no requieren A/C ni calefacción, por eso se modela como constante y no como carga térmica."
+consumo_wltp,13.2,kWh/100km,homologacion,"evkx.net / evspecs.org, consumo WLTP combinado (lado batería, sin pérdidas de carga)",Objetivo de la validación del paso 3. La cifra con pérdidas de carga es 15.2.
+autonomia_wltp,340.0,km,homologacion,"evkx.net, autonomía WLTP combinada",
+bateria_util,44.9,kWh,fabricante,"Capacidad neta utilizable, Blade Battery LFP",

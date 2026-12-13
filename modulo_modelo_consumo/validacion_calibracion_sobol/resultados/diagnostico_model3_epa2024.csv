@@ -1,0 +1,4 @@
+caso,crr0,CdA_m2,modelo_kWh_100km,meta_kWh_100km,error_pct
+"actual (certificado L13 2019-2020, SR/LR promedio)",0.0092,0.6079,14.17,11.24,26.1
+EPA MY2024 Model 3 RWD (3R124-649670),0.00636,0.4526,11.46,11.24,1.9
+EPA MY2024 Model 3 Long Range AWD (3D224-649671),0.00729,0.5231,12.5,11.24,11.2

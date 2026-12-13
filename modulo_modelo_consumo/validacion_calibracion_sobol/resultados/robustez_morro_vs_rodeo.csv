@@ -1,0 +1,2 @@
+par,nombre_a,nombre_b,p_gana_corta,km_corta,km_larga,desnivel_corta,desnivel_larga,E_corta_media,E_larga_media,ahorro_medio_pct,ahorro_p5_pct,ahorro_p95_pct
+morro_vs_rodeo,corta con morro,rodeo suave,0.5414166666666667,5.4,8.2,170.0,170.0,1.5463075262126136,1.5501463129170292,2.4436235828384327,0.20388039438095543,5.550273718917548

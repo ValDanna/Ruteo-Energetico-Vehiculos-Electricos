@@ -1,0 +1,4 @@
+vehiculo_id,meta_nedc,modelo_nedc,error_nedc_pct,error_p_aux0_pct,error_extremo_favorable_pct,resultado,fuente_meta
+byd_yuan_up,11.87,12.79,7.7,0.1,-4.2,PASA,bydauto.com.co (380 km NEDC)
+chery_icar_03,16.02,14.47,-9.7,-15.3,-19.5,PASA,chery.com.co (410 km NEDC)
+byd_seagull_dolphin_mini,,,,,,NO SIMULABLE,"405 km es CLTC (carnewschina.com, evkx.net), ciclo no reconstruido"

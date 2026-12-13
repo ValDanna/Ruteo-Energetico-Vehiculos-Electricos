@@ -5,6 +5,7 @@ Energía que sale de la batería (o entra a ella) al recorrer un tramo de la red
 ## Contenido
 
 - `modelo_consumo/`: versión de Bogotá. Física del tramo (capa 1) en `modelo.py`, `parametros.py`, `vehiculos_flota.py`, `franjas_horarias.py` e `interfaz_grafo.py`; costo de arrancar y frenar (capa 2) en `capa2_paradas/`.
+- `validacion_calibracion_sobol/`: código de validación contra homologación (WLTC y NEDC), calibración con eVED, análisis de Sobol y prueba del Model 3 con EPA 2024, con su README para ejecutarlo. No entra en las huellas de D4.
 - `modelo_consumo_v2/`: versión de Medellín y sensibilidad de semáforos. Misma capa 1 y capa 2, con `vehiculos_flota.py` de la v2 (solo cambia metadatos de validación, ningún parámetro físico) y la subcarpeta `medellin/` (velocidades por tipo de vía y franja).
 
 ## Cómo se usa

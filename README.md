@@ -15,6 +15,7 @@ El trabajo está dividido en módulos. Cada módulo tiene su propia carpeta y su
 | Carpeta | Módulo | Qué produce |
 |---|---|---|
 | `modulo_terreno_pendiente` | Terreno y pendiente | Pendiente de cada segmento de las dos redes con su error, a partir de los modelos de terreno LiDAR, y error vertical medido con los vértices del IGAC |
+| `modulo_modelo_consumo` | Modelo de consumo | Energía que gasta cada uno de los doce vehículos en cada tramo de la red, con su validación contra la homologación y contra eVED, la calibración y el análisis de Sobol |
 | `modulo_grafo` | Grafo vial y ruteo | Grafo dirigido de cada ciudad, rutas de mínima distancia y de mínimo consumo, y batería necesaria para llegar a una estación de carga |
 | `modulo_inventario_estaciones` | Estaciones de carga | Inventario de estaciones de carga a partir de OpenStreetMap y OpenChargeMap |
 | `pagina_web` | Página web | Presentación interactiva de los resultados de las dos ciudades |

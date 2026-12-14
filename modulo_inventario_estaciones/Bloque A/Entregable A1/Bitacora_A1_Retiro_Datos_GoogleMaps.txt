@@ -26,9 +26,9 @@ datos de estaciones de carga eléctrica mediante Google Maps. Estos
 datos permitieron realizar un contraste preliminar con la
 información obtenida desde OpenStreetMap.
 
-Los registros históricos de Google Maps NO fueron eliminados.
-Fueron conservados como material de referencia interna, con fines
-de documentación histórica del proceso realizado previamente.
+Los registros históricos de Google Maps se conservaron como
+referencia interna hasta el 14 de diciembre de 2026, fecha en que
+se eliminaron (ver sección 7).
 
 Estado del material archivado:
 ARCHIVADO - REFERENCIA INTERNA - NO UTILIZAR EN EL ANÁLISIS.
@@ -140,5 +140,17 @@ La actividad A1 se considera completada cuando:
 - Google Maps no participa en el circuito analítico vigente;
 - la decisión queda registrada en esta bitácora metodológica.
 
+7. ELIMINACIÓN DEL MATERIAL HISTÓRICO
+-------------------------------------
+
+Fecha: 14 de diciembre de 2026.
+
+Los 29 registros de estaciones de carga de Bogotá tomados de Google
+Maps en la etapa exploratoria, y el archivo de referencia interna
+que los contenía, se eliminaron de todas las carpetas y copias del
+equipo. Se eliminaron porque las condiciones de servicio de Google
+no autorizan almacenar su contenido. Ningún resultado del trabajo
+dependía de ellos.
+
 Estado final:
-A1 COMPLETADO
+A1 COMPLETADO - REGISTROS ELIMINADOS

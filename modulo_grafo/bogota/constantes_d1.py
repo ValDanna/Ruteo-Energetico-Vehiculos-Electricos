@@ -858,8 +858,8 @@ SHA256_REVISION_EXTREMAS_MED = "f10b110c78652820f08e4d0f9e7914795ac8580c45bdbad2
 # Sensibilidad: la red oficial NO cambia; aparte se corre sin escaleras ni senderos.
 CATEGORIAS_NO_VEHICULARES_MED = ("Escalera", "Sendero_o_paso_angosto")
 # Version oficial de D4 Medellin (celda 23): bitacora de la corrida citada y su huella.
-BITACORA_OFICIAL_D4M = "bitacora_ejecucion_D4M_20261202_082941_cierre_092843.json"
-SHA256_BITACORA_OFICIAL_D4M = "9b076b39c8839d26cce2f01aa40caa964a6e68ed6001fbd44a19085c9902018e"
+BITACORA_OFICIAL_D4M = "bitacora_ejecucion_D4M_20261213_014522_cierre_024249.json"
+SHA256_BITACORA_OFICIAL_D4M = "db36a215faede6f8e60e384d599882bc7d77e3869adfe27701d4a31041234cd5"
 
 # ---------------------------------------------------------------- D4 regla de puentes
 # Mismo criterio que Medellin: una arista extrema sobre puente o tunel (marca de OSM,
@@ -869,3 +869,23 @@ SHA256_BITACORA_OFICIAL_D4M = "9b076b39c8839d26cce2f01aa40caa964a6e68ed6001fbd44
 ARCHIVO_REGLA_PUENTES = "regla_puentes_castigo.csv"
 SHA256_REGLA_PUENTES = "aaf96937d808ac947fdc2610bb77716101f1c88cbe6534ff69cd4f35e09e3ca6"
 REGLA_PUENTES_D4 = True              # False = castigar todas las extremas
+
+# ---------------------------------------------------------------- Figuras de la tesis (N33, N34)
+# Cada cuaderno dibuja SOLO su ciudad (celda 17b), pero con estas escalas fijas, para que
+# las figuras de Bogota y Medellin se puedan comparar. Valores elegidos para que quepan las
+# dos ciudades (percentiles 0,5 y 99,5 de las esquinas de las dos juntas, redondeados).
+VERSION_FIGURAS_TESIS = "v4"
+ESCALA_MAPA_LLEGAR_PCT = (-2.0, 4.0)     # % de bateria para llegar a cargar
+ESCALA_MAPA_VOLVER_PCT = (0.0, 12.0)     # % de bateria para volver desde la estacion
+EJE_K_PCT = (0.0, 14.0)                  # % de rutas con algun tramo > 35 % (figura de k)
+EJE_AHORRO_CARROS_PCT = (0.0, 30.0)      # % de viajes con ahorro > 5 % (figura por carro)
+EJE_ASCENSO_BAJA_PCT = (0.0, 10.0)       # baja de la energia total, figura de ascenso
+EJE_ASCENSO_MAY5_PCT = (0.0, 60.0)       # % de viajes con ahorro > 5 %, figura de ascenso
+EJE_ASCENSO_X_M_KM = 120.0               # eje x de la figura de ascenso
+BORDES_ASCENSO_FIG_M_KM = (0, 5, 10, 15, 20, 30, 40, 60, 80, float("inf"))
+MIN_VIAJES_BIN_ASCENSO = 30              # tramos de ascenso con menos viajes no se dibujan
+# Limites administrativos para los mapas (opcionales; van en datos_crudos/recibidos/):
+#   Bogota  : "Localidad. Bogota D.C.", Shape File, datosabiertos.bogota.gov.co (CC BY 4.0)
+#   Medellin: "Comunas y Corregimientos", GeoMedellin (Departamento Administrativo de Planeacion)
+ARCHIVO_LIMITES_BOG = "limites_localidades_bogota.zip"
+ARCHIVO_LIMITES_MED = "limites_comunas_medellin.zip"

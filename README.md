@@ -42,8 +42,10 @@ Python. Las librerías y sus versiones están en el archivo `requirements.txt` d
 |---|---|---|
 | Pendiente de Bogotá | `bogota_pendientes_segmentos_mdt2020_v1_1.csv` | `445009d19b07c61d7e0e789c5ab0adf3a56a794dec8640baf54e61c4ea560c4b` |
 | Pendiente de Medellín | `medellin_pendientes_segmentos_dtm2021_v3.csv` | `2aaba7230df0845116775e5100d3bc9292f67c4041a33aed1082d28d69f68e5e` |
-| Ruteo de Bogotá | `bitacora_ejecucion_D4_20261119_130812_cierre_192643.json` | `043c671e0d3f…` |
-| Ruteo de Medellín | `bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json` | `59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f` |
+| Ruteo de Bogotá (corrida oficial) | `bitacora_ejecucion_D4_20261213_043303_cierre_095624.json` | `219395eafb2fdb31fe96d93b51626152d40fc36410402970ee8e9cf803b3feb3` |
+| Ruteo de Bogotá (versión oficial) | `D4_version_oficial.json` | `3edf4a8f0654daf94b050b5dfa224a84d4e606ed9c2323ecbadc95cc11df3a48` |
+| Ruteo de Medellín (corrida oficial) | `bitacora_ejecucion_D4M_20261213_014522_cierre_024249.json` | `db36a215faede6f8e60e384d599882bc7d77e3869adfe27701d4a31041234cd5` |
+| Ruteo de Medellín (versión oficial) | `D4M_version_oficial.json` | `9364dd4d494464a18e5871a8bbd68e033ae95f751e871dc9bbb24fdbb569a07f` |
 
 ## Datos y licencias
 

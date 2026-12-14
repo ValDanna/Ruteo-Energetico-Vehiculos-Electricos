@@ -43,8 +43,8 @@ Carpeta de trabajo
    La celda de incertidumbre de la pendiente necesita además, del módulo de terreno:
         alturas_simuladas_medellin.npz    983ee4e45e56f724a289f683e6b03d3710f80437f1fb92dfab3430a781bd9b81
    Hace 100 simulaciones y escribe en entregables/D4_medellin/incertidumbre.
-   Corrida oficial: bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json
-      SHA256 59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f
+   Corrida oficial: bitacora_ejecucion_D4M_20261213_014522_cierre_024249.json
+      SHA256 db36a215faede6f8e60e384d599882bc7d77e3869adfe27701d4a31041234cd5
 
 5. Comprobar la reproducción
    Igual que en Bogotá: al volver a correr, cada archivo debe salir como "ya existe, idéntico"; si sale

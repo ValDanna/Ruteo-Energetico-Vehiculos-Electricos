@@ -92,14 +92,18 @@ La comparación principal es entre la ruta más corta y la **ruta de mínimo con
 | Malla Vial congelada (huella del conjunto) | Bogotá | 3d8963916697159423856913110c144661d42abdbc12c67398058dee6a8df75e |
 | D2M_segmentos_para_pendiente.gpkg (huella de segmentos) | Medellín | 5baf0bc9b8d2ac59a29b21eafe4d36cd8c2803ce5e966d095fd2ca6db587a590 |
 | Capa «Sentido vial» congelada (huella del conjunto) | Medellín | c9d53ebbdffe80e2de23167f82954e8015900c7d06fc5c308826ca043797358c |
-| D3_grafo_con_pendiente_sigma0536_v1_1.csv | Bogotá | [completar] |
-| D3M_grafo_con_pendiente_med_sigma054.csv | Medellín | [completar: 845158ec00ad…] |
-| bitacora_ejecucion_D4_20261119_130812_cierre_192643.json | Bogotá | [completar: 043c671e0d3f…] |
-| bitacora_ejecucion_D4M_20261120_092658_cierre_102743.json | Medellín | 59bfabe40322c83abc058461137bd6d9fc85e5c42e4fcebaf7d5f65e7621796f |
-| D4_version_oficial.json | Bogotá | [completar] |
-| D4M_version_oficial.json | Medellín | [completar] |
-| D4_resumen_energia_ponderado_v2.csv | Bogotá | [completar] |
-| D4M_resumen_energia_ponderado.csv | Medellín | [completar] |
+| D3_grafo_con_pendiente_sigma0536_v1_1.csv | Bogotá | f07bbcd37a8f969f67e7b3c5d5597664b4c41104a2da19131383e7a143a3125e |
+| D3M_grafo_con_pendiente_med_sigma054.csv | Medellín | 845158ec00adc08939a1148a9ef1f05331f86d085e098d174a803b8d14d78cc3 |
+| bitacora_ejecucion_D4_20261213_043303_cierre_095624.json (corrida oficial) | Bogotá | 219395eafb2fdb31fe96d93b51626152d40fc36410402970ee8e9cf803b3feb3 |
+| bitacora_ejecucion_D4M_20261213_014522_cierre_024249.json (corrida oficial) | Medellín | db36a215faede6f8e60e384d599882bc7d77e3869adfe27701d4a31041234cd5 |
+| D4_version_oficial.json | Bogotá | 3edf4a8f0654daf94b050b5dfa224a84d4e606ed9c2323ecbadc95cc11df3a48 |
+| D4M_version_oficial.json | Medellín | 9364dd4d494464a18e5871a8bbd68e033ae95f751e871dc9bbb24fdbb569a07f |
+| D4_resumen_energia_ponderado_v2.csv | Bogotá | 215fb2ec5557484489c377595abe9215b68e42aebfeec7e167909c4822907dc2 |
+| D4M_resumen_energia_ponderado.csv | Medellín | a69be8846630453c5b44b72ceb17f23ef1cb36a2d8b4996c7e76842091c4bb66 |
+| D4_incertidumbre_resumen.csv | Bogotá | 56992ef3dec54936145a342814b9a5f28103bb7b3f828eb35b040c5242fd3785 |
+| D4M_incertidumbre_resumen.csv | Medellín | d175b1d8e29399791e3ec22532fd1e89d7ce9ea891bec72b67c8fe15c51cd1f4 |
+| D4_masa_resumen.csv | Bogotá | 5e67b2da7f5d12128420075acb9c4814fb7209c62594f82dfa0799470731a6e6 |
+| D4M_masa_resumen.csv | Medellín | 81143751988c661650ae7d2363c27570b6498bef2759f756fb456c571c61490d |
 
 Los GeoPackage se identifican por la huella de sus segmentos (identificador y geometría, ordenados) y no por el SHA256 del archivo, porque el GeoPackage guarda la hora en que se escribió y su SHA256 cambia en cada corrida aunque el contenido sea el mismo.
 

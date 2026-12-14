@@ -1,5 +1,7 @@
 # Página web
 
+Autor: Jhonny Andrés Calpa Forero
+
 Presentación interactiva de los resultados de Bogotá y Medellín. La página es `historia/bogota.html`: explica el método por fases, muestra las cifras principales y tiene un mapa de las dos ciudades donde se puede planear un viaje con cualquiera de los doce carros.
 
 La página no calcula resultados nuevos. Lee los archivos que `empaquetar_bogota.py` arma a partir de las salidas oficiales de D4, y al abrirse vuelve a resolver en el navegador una muestra de viajes que D4 ya había resuelto para comprobar que dan lo mismo.

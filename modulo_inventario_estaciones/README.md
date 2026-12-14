@@ -1,5 +1,7 @@
 # Módulo de inventario de estaciones de carga
 
+Autor: Jhonny Andrés Calpa Forero
+
 Este módulo arma el inventario de estaciones de carga de Bogotá y Medellín a partir de dos fuentes abiertas, OpenStreetMap (OSM) y OpenChargeMap (OCM). Cruza las dos fuentes para saber cuáles registros son la misma estación y mide qué datos de cada estación sirven para rutear. El módulo del grafo usa este inventario para ubicar las estaciones en la red y medir la accesibilidad.
 
 Se hace en dos bloques:

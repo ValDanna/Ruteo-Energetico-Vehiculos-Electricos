@@ -1,5 +1,7 @@
 # Módulo del grafo y ruteo
 
+Autor: Jhonny Andrés Calpa Forero
+
 Este módulo arma la red vial dirigida de Bogotá y de Medellín y se la entrega al módulo de terreno, que calcula la pendiente de cada segmento. Después une esas pendientes con la red, les pone el consumo que da el módulo de consumo y compara, para una muestra de viajes, la ruta más corta contra la ruta de mínimo consumo. También mide cuánta batería hace falta para llegar a una estación de carga desde cada esquina.
 
 Se trabaja en tres pasos por ciudad:

@@ -52,7 +52,8 @@ Carpeta de trabajo
    La celda 25 (incertidumbre de la pendiente) necesita además, del módulo de terreno:
         alturas_simuladas_bogota.npz      419be2175f36100c6658599be84e60bb03dae522d9a130050d53b303a6443dec
    Hace 100 simulaciones, tarda cerca de tres horas y escribe en entregables/D4/incertidumbre.
-   Corrida oficial: bitacora_ejecucion_D4_20261119_130812_cierre_192643.json
+   Corrida oficial: bitacora_ejecucion_D4_20261213_043303_cierre_095624.json
+      SHA256 219395eafb2fdb31fe96d93b51626152d40fc36410402970ee8e9cf803b3feb3
 
 5. Comprobar la reproducción
    Ningún cuaderno sobrescribe un resultado. Si se vuelve a correr sobre la misma carpeta, cada archivo debe

@@ -9,7 +9,7 @@ scipy==1.18.1
 networkx==3.6.1
 matplotlib==3.11.0
 folium==0.20.0
-# Solo D2 (descarga y lectura de fuentes). [completar versiones con: pip show requests fiona rasterio]
-requests
-fiona
-rasterio
+# Solo D2 (descarga y lectura de fuentes).
+requests==2.34.2
+fiona==1.10.1
+rasterio==1.5.1

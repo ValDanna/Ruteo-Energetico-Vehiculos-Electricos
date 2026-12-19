@@ -581,8 +581,15 @@ CAPA_PARADAS_D4 = True
 
 # Carro base, franjas y forma de la pendiente
 VEHICULO_BASE_D4 = "byd_dolphin_449"
-VEHICULOS_VALIDADOS_D4 = {"byd_dolphin_449", "chevrolet_spark_euv", "kia_ev5_light",
-                          "mg4_electric_urban", "kia_ev9_gtline"}   # criterio A del modelo de consumo
+# Vehículos validados por el modelo de consumo (Tabla 4.11): criterio A, error del consumo
+# combinado de a lo sumo 10 %. Es la única definición que usa el código.
+VEHICULOS_VALIDADOS_D4 = {"renault_kwid_etech", "chevrolet_spark_euv", "mg4_electric_urban",
+                          "byd_dolphin_449", "byd_yuan_up", "chery_icar_03", "kia_ev5_light",
+                          "byd_tang_gs", "kia_ev9_gtline"}
+
+VEHICULOS_NO_VALIDADOS_D4 = {"tesla_model_3_rwd", "tesla_model_y_rwd"}
+VEHICULOS_NO_COMPARABLES_D4 = {"byd_seagull_dolphin_mini"}   # meta en ciclo CLTC
+
 HORA_BASE_D4 = 12.0                                  # valle de dia
 HORAS_POR_FRANJA_D4 = {"pico_manana": 7.0, "valle_dia": 12.0, "pico_tarde": 17.5,
                        "valle_noche": 21.5, "madrugada": 2.0}

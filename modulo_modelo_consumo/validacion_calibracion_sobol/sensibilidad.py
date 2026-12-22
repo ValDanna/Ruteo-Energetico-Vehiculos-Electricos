@@ -98,7 +98,7 @@ ESCENARIOS = {
     "subida_6pct": dict(pendiente_pct=6.0, patron="constante",
                         desc="mismo ciclo subiendo al 6% sostenido (ladera de los cerros)"),
     "ida_vuelta_6pct": dict(pendiente_pct=6.0, patron="ida_vuelta",
-                            desc="sube 6% y vuelve bajando 6% (aísla la regeneración)"),
+                            desc="sube 6% la mitad de la distancia y baja 6% la otra mitad (desnivel neto cero; aísla la regeneración)"),
 }
 
 
@@ -107,7 +107,7 @@ def sobol_escenario(escenario: str, N: int = 512, ciudad: str = "bogota",
     cfg = ESCENARIOS[escenario]
     ciclo = wltc_urbano()
     v = ciclo.v_kmh.values
-    pend_pct = perfil_pendiente_sintetico(len(v), cfg["pendiente_pct"], cfg["patron"])
+    pend_pct = perfil_pendiente_sintetico(len(v), cfg["pendiente_pct"], cfg["patron"], v_kmh=v)
     theta = np.arctan(pend_pct / 100.0)
     rho = densidad_ciudad(ciudad)
 
@@ -286,7 +286,7 @@ def tornado_oat(ciudad: str = "bogota", escenario: str = "subida_6pct"):
     ciclo = wltc_urbano()
     v = ciclo.v_kmh.values
     theta = np.arctan(perfil_pendiente_sintetico(
-        len(v), cfg["pendiente_pct"], cfg["patron"]) / 100.0)
+        len(v), cfg["pendiente_pct"], cfg["patron"], v_kmh=v) / 100.0)
     rho = densidad_ciudad(ciudad)
 
     x_ref = np.array([np.mean(b) for b in PROBLEMA["bounds"]])

@@ -44,19 +44,27 @@ def wltc_urbano() -> pd.DataFrame:
 
 
 def perfil_pendiente_sintetico(n: int, pendiente_pct: float,
-                               patron: str = "constante") -> np.ndarray:
+                               patron: str = "constante",
+                               v_kmh=None) -> np.ndarray:
     """Perfil de pendiente en % para pruebas controladas.
 
     'constante'  : misma pendiente todo el trayecto
-    'ida_vuelta' : primera mitad subiendo, segunda bajando (cierra en la misma
-                   altura, así se aísla cuánta energía devuelve la regeneración)
+    'ida_vuelta' : primera mitad de la DISTANCIA subiendo, segunda bajando.
+                   Se parte por distancia acumulada (no por tiempo), de modo
+                   que el ascenso y el descenso son iguales y el perfil cierra
+                   en la misma altura; así se aísla cuánta energía devuelve la
+                   regeneración. Requiere `v_kmh` (velocidad de cada segundo).
     'sierra'     : alternancia cada 100 s, tipo topografía de ladera
     """
     if patron == "constante":
         return np.full(n, pendiente_pct)
     if patron == "ida_vuelta":
+        if v_kmh is None:
+            raise ValueError("'ida_vuelta' parte el perfil por distancia: "
+                             "pase v_kmh")
+        dist = np.cumsum(np.asarray(v_kmh, dtype=float) / 3.6)
         p = np.full(n, pendiente_pct)
-        p[n // 2:] = -pendiente_pct
+        p[dist > dist[-1] / 2.0] = -pendiente_pct
         return p
     if patron == "sierra":
         t = np.arange(n)

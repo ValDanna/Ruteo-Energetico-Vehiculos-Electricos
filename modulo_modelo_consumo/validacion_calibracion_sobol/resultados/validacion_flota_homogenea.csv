@@ -10,4 +10,4 @@ kia_ev9_gtline,WLTP,18.75,18.75,20.33,8.4,8.4,18.3,-2.4,PASA,vehiculos_flota.py 
 mg4_electric_urban,WLTP,13.17,13.17,13.34,1.3,1.3,12.03,-8.6,PASA,vehiculos_flota.py (sin cambio)
 renault_kwid_etech,"WLTP (Dacia Spring, misma plataforma)",8.99,11.65,11.98,33.3,2.8,10.88,-6.6,PASA,evspecs.org/tech-specs/dacia/spring-2021-2024/electric-45
 tesla_model_3_rwd,WLTP,11.24,11.24,14.17,26.1,26.1,13.06,16.2,NO PASA,vehiculos_flota.py (sin cambio)
-tesla_model_y_rwd,WLTP,12.0,12.0,13.36,11.3,11.3,12.18,1.5,EXPLICABLE POR INCERTIDUMBRE DE PARAMETROS,vehiculos_flota.py (sin cambio)
+tesla_model_y_rwd,WLTP,12.0,12.0,13.36,11.3,11.3,12.18,1.5,NO PASA (CABE EN EL EXTREMO FAVORABLE; CAUSA NO IDENTIFICADA),vehiculos_flota.py (sin cambio)

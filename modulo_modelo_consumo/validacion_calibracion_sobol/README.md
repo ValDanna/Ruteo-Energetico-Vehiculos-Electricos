@@ -23,7 +23,7 @@ Cada script escribe sus tablas en `resultados/` y `run_todo.py` crea además `fi
 | `validacion_flota.py`, `diagnostico_flota_wltp.py` | Versiones previas de la validación de la flota y su diagnóstico | Respaldo del proceso |
 | `validacion.py`, `ciclos.py` | Validación del BYD Dolphin por fase del WLTC y reconstrucción de los ciclos (`datos/wltc_class3b.csv`) | Tabla 4.11 y Figura 4.1 |
 | `calibracion.py` | Calibración con eVED de cuatro parámetros (Cd·A, Crr0, eficiencia de tracción y de regeneración): 678 viajes, RMSE de 6,16 kWh/100 km, dos parámetros en el borde. No se adoptó | 4.1.4 |
-| `sensibilidad.py` | Índices de Sobol (N = 512) en tres escenarios: urbano plano, subida de 6 % y perfil que sube y baja | Tabla 4.12 |
+| `sensibilidad.py` | Índices de Sobol (N = 512, 100 remuestreos) en tres escenarios: urbano plano, subida de 6 % (desnivel neto +470 m) y perfil que sube y baja (partido por distancia, desnivel neto cero) | Tabla 4.12 |
 | `diagnostico_model3_epa2024.py` | Model 3 con los coeficientes EPA del año modelo 2024 (+26,1 % pasa a +1,9 %); es una prueba, no cambia el modelo | 4.1.4, 4.1.7 y 5.1.2 |
 | `run_todo.py` | Corre calibración, sensibilidad y figuras | |
 | `modelo_consumo.ipynb` | Cuaderno con todos los pasos y sus salidas | |

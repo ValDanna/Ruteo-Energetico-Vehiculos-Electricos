@@ -18,7 +18,7 @@ Cada script escribe sus tablas en `resultados/` y `run_todo.py` crea además `fi
 
 | Archivo | Qué hace | Dónde se usa en la tesis |
 |---|---|---|
-| `validacion_flota_homogenea.py` | Valida los 12 vehículos contra el WLTC clase 3b con la regla única de la meta (criterio A) | Tabla 4.11 (vehículos con ciclo WLTP) |
+| `validacion_flota_homogenea.py` | Valida contra el WLTC clase 3b, con la regla única de la meta (criterio A), los nueve vehículos con ciclo WLTP; el Yuan Up, el iCAR 03 (NEDC) y el Seagull (CLTC) salen aquí como no comparables y los dos primeros se tratan en `validacion_nedc.py` | Tabla 4.11 (vehículos con ciclo WLTP) |
 | `validacion_nedc.py` | Simula el ciclo NEDC para el BYD Yuan Up y el Chery iCAR 03 | Tabla 4.11 (filas con ciclo NEDC) |
 | `validacion_flota.py`, `diagnostico_flota_wltp.py` | Versiones previas de la validación de la flota y su diagnóstico | Respaldo del proceso |
 | `validacion.py`, `ciclos.py` | Validación del BYD Dolphin por fase del WLTC y reconstrucción de los ciclos (`datos/wltc_class3b.csv`) | Tabla 4.11 y Figura 4.1 |

@@ -56,7 +56,7 @@ def clasificar(vid, err, err_fav):
     if abs(err) <= TOL:
         return "PASA"
     if abs(err_fav) <= TOL:
-        return "EXPLICABLE POR INCERTIDUMBRE DE PARAMETROS"
+        return "NO PASA (CABE EN EL EXTREMO FAVORABLE; CAUSA NO IDENTIFICADA)"
     return "NO PASA"
 
 
@@ -86,9 +86,10 @@ def main():
     print(df.drop(columns="fuente_meta").to_string(index=False))
     comp = df[~df.vehiculo_id.isin(NO_COMPARABLE)]
     n_pasa = (comp.resultado == "PASA").sum()
-    n_expl = (comp.resultado.str.startswith("EXPLICABLE")).sum()
-    print(f"\nComparables con WLTP: {len(comp)} | pasan ±10 %: {n_pasa} | explicables por incertidumbre: {n_expl} "
-          f"| no pasan: {(comp.resultado == 'NO PASA').sum()} | no comparables: {len(NO_COMPARABLE)}")
+    n_extremo = (comp.resultado.str.contains("CABE EN EL EXTREMO")).sum()
+    print(f"\nComparables con WLTP: {len(comp)} | pasan ±10 %: {n_pasa} "
+          f"| no pasan: {(comp.resultado.str.startswith('NO PASA')).sum()} "
+          f"(de ellos, {n_extremo} caben en el extremo favorable, sin causa identificada) | no comparables: {len(NO_COMPARABLE)}")
     print(f"Total que pasan ±10 % (incluidos NEDC/CLTC como solo indicativo): {(df.error_homogeneo_pct.abs() <= 10).sum()} de {len(df)}")
 
 

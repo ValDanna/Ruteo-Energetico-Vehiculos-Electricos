@@ -34,7 +34,7 @@ Pendientes de Medellin sobre el DTM-LiDAR 2021: instrucciones de ejecucion
    Las salidas quedan en datos_salida: el CSV, su .sha256, las huellas, el
    manifiesto, la bitacora, las validaciones y la sensibilidad.
 
-5. Revisar la bitacora (datos_salida\medellin_pendientes_bitacora_v2.log). Debe decir:
+5. Revisar la bitacora (datos_salida\medellin_pendientes_bitacora_v3.log). Debe decir:
      - Parametros: sigma_z 0.539 m (RMSEz de 9 vertices IGAC), ancho 59.2 m, CRS EPSG:9377 -> EPSG:6257
      - contrato verificado: fe8976109f55b8c0556cacc934252ca1e93b4855285ccdd7d1e9e0b2416486c8
      - gpkg verificado: huella 5baf0bc9b8d2ac59a29b21eafe4d36cd8c2803ce5e966d095fd2ca6db587a590, 39,160 segmentos
@@ -53,24 +53,24 @@ Pendientes de Medellin sobre el DTM-LiDAR 2021: instrucciones de ejecucion
    El CSV principal va en UTF-8 sin BOM (su SHA es el registrado en el modulo del
    grafo). Los demas CSV van en UTF-8 con BOM para que Excel muestre las tildes.
 
-6. Auxiliares (despues del principal, desde la carpeta codigo):
-     python auxiliares\aux_verificar_contrato.py
-     python auxiliares\aux_tuneles.py
-     python auxiliares\aux_pendientes_extremas.py
-     python auxiliares\aux_vertices_igac.py
-     python auxiliares\aux_alineacion_mdt.py
-     python auxiliares\aux_ancho_correlacion.py
-     python auxiliares\aux_paso_muestreo.py
-     python auxiliares\aux_sigma_por_terreno.py
-     python auxiliares\aux_crs_mdt.py
-     python auxiliares\aux_revision_street_view.py
-     python auxiliares\aux_comparacion_30m.py
-     python auxiliares\aux_ascenso_linea_recta_medellin.py
-     aux_ascenso_linea_recta_medellin necesita datos_entrada\nodos_medellin.csv
+6. Auxiliares (despues del principal):
+     auxiliares\aux_verificar_contrato.py
+     auxiliares\aux_tuneles.py
+     auxiliares\aux_pendientes_extremas.py
+     auxiliares\aux_vertices_igac.py
+     auxiliares\aux_alineacion_mdt.py
+     auxiliares\aux_ancho_correlacion.py
+     auxiliares\aux_paso_muestreo.py
+     auxiliares\aux_sigma_por_terreno.py
+     auxiliares\aux_crs_mdt.py
+     auxiliares\aux_revision_street_view.py
+     auxiliares\aux_comparacion_30m.py
+     auxiliares\aux_ascenso_linea_recta_medellin.py
+     aux_ascenso_linea_recta_medellin necesita nodos_medellin.csv
      (modulo del grafo)
    Escriben en datos_salida\auxiliares. aux_alineacion_mdt, aux_ancho_correlacion
    y aux_paso_muestreo cortan del MDT el recorte del Olaya Herrera y comprueban
-   que sea el mismo (SHA ). aux_vertices_igac, aux_sigma_por_terreno y aux_crs_mdt       	necesitan el MDT completo
+   que sea el mismo (SHA 2eef0c7b18aec6ad0930e62e1bb7869c7518acdd488d23a3ebbaa7caaa58c9dd). aux_vertices_igac, aux_sigma_por_terreno y aux_crs_mdt       	necesitan el MDT completo 
    para la diferencia en cada vertice. aux_comparacion_30m necesita internet y
    descarga la tesela Copernicus si no esta. Cada auxiliar dice en su encabezado
    que lee, que escribe y el resultado obtenido.
@@ -89,7 +89,7 @@ Pendientes de Medellin sobre el DTM-LiDAR 2021: instrucciones de ejecucion
    da, por franja de pendiente (35 a 50 % y mas de 50 %), la proporcion de
    calles reales y de pasos peatonales con intervalo de Wilson al 95 %.
 
-8. Cuaderno del EDA: Abrir medellin_eda.ipynb desde la carpeta
+8. Cuaderno del EDA: Abrir medellin_eda_terreno_pendiente.ipynb desde la carpeta
    codigo y ejecutar todas las celdas.
 
 9. Para el modulo del grafo se utilizan principalmente, de datos_salida:
